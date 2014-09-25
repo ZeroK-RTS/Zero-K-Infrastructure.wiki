@@ -360,13 +360,20 @@ reply in the same tone. In intern discussions "anything goes" but whenever you a
 steam forum you are representing the game.
 
 Some statements that in any form are unacceptable:
-*"It is open source, go help fix it." -- they are players, not developers.
-*"The game is actually very easy and casual" -- A game with 100+ units is never easy. A game with so much focus on interface & hotkeys is never casual.
-*"It is free and you get what you pay for" -- Free software is a selling point or "ideal", not an excuse.
-*"You are too stupid for xy" -- obvious.
-*"Game/Lobby XY is even worse" -- obvious.
-If you feel you can not communicate without falling into such behaviour, then stay away from newbies.
-That also goes to players "fan boys" who might want to defend their favorite game.
+*'''"It is open source, go help fix it."''' -- they are players, not developers.
+*'''"The game is actually very easy and casual"''' 
+**A game with 100+ units is never easy. 
+**A game with so much focus on interface & hotkeys is never casual.
+*'''It is free and you get what you pay for"'''
+**Free software is a selling point or "ideal", not an excuse. This WILL annoy players who got attracted by the OS part
+*'''"You are too stupid for xy"'''
+**obvious.
+*'''"Game/Lobby XY is even worse"'''
+**obvious.
+
+'''If you feel you can not communicate without falling into such behaviour, then stay away from newbies.'''
+
+That also goes to players who might want to defend their favorite game. Do not be an overzealous "fan boy"
 
 
 No false joke advices, no matter how obvious it seems to you:
