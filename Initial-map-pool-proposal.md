@@ -14,8 +14,8 @@ Overall, the pool should be a good representative cross-section of the styles of
 * Red Comet (It's pretty iconic)  
 * Comet Catcher Redux (Also iconic, though less so than Red Comet)  
 * Wanderlust (Solid map for bots, though does work with most factories; possibly too defensive)  
-* Intersection  
-* Calayo (Possibly an issue for lighting)  
+* Intersection   
+* Desert Needle Small  
 * Eye of Horus (Nice middle ground between the comets)  
 * Tartarus (Excellent design, but the lava in the middle will need to change to look more cooled to avoid confusion)  
 * (_maybe_) Altair Crossing (Good demonstration of the power of reclaim; might be too esoteric in playstyle)  
@@ -24,11 +24,11 @@ Overall, the pool should be a good representative cross-section of the styles of
 * Red Comet  
 * Comet Catcher Redux  
 * Eye of Horus  
+* Desert Needle Small 
 * Titan Duel (End 1v1 repeats here)  
 * Bandit Plains  
 * Valles Marineris  
 * Tabula  
-* Desert Needle Small  
 
 ##5v5+ (if automatched):
 
