@@ -29,3 +29,10 @@ Overall, the pool should be a good representative cross-section of the styles of
 * Valles Marineris  
 * Tabula  
 * Desert Needle Small  
+
+##5v5+ (if automatched):
+
+##FFA (if automatched):
+
+##Chickens (if automatched):
+
