@@ -193,7 +193,8 @@ They will randomly play anything.
 possible.
 
 '''STATUS:'''
-...There are "featured" maps but those are way too many.
+...There are "featured" maps but those are way too many.  
+A [map list proposal](https://github.com/ZeroK-RTS/Zero-K-Infrastructure/wiki/Initial-map-pool-proposal) has been added to the wiki.
 
 
 ==Testing==
