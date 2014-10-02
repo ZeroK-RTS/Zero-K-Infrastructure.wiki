@@ -18,7 +18,7 @@ Overall, the pool should be a good representative cross-section of the styles of
 * Calayo (Possibly an issue for lighting)  
 * Eye of Horus (Nice middle ground between the comets)  
 * Tartarus (Excellent design, but the lava in the middle will need to change to look more cooled to avoid confusion)  
-* _maybe_ Altair Crossing (Good demonstration of the power of reclaim; might be too esoteric in playstyle)  
+* (_maybe_) Altair Crossing (Good demonstration of the power of reclaim; might be too esoteric in playstyle)  
 
 ##2v2 - 4v4:  
 * Red Comet  
