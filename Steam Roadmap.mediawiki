@@ -214,6 +214,8 @@ Even one such video would be more helpful than endless discussions.
 *Must work out of the box, without tweaking.
 *No "moving that menu a bit too left", no "making this list a bit bigger", no "change cameraspeed":
 Delete all your configs and custom configurations because that is how new players will experience it.
+
+===Hotkeys===
 *Hotkey selection should be clearer. Epic menu may not be the best framework for this, as it uses a simple list, while most RTS games either use a grid or a tree. 
 *"Construction Hotkeys" in should probably just be removed (Integral Menu/Command Panel deals with this in a gridded fashion, its alternatives also have their own way of doing production hotkeys). 
 *"Selection Hotkeys" could probably benefit from some thought given to the various groups this may be useful for. Rise of Nations is a good example of type-based selection hotkeys done very well, though that game only applies them to buildings.
