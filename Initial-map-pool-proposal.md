@@ -35,4 +35,5 @@ Overall, the pool should be a good representative cross-section of the styles of
 ##FFA (if automatched):
 
 ##Chickens (if automatched):
-
+* Chicken Nuggets (it's built for the gametype)
+* Chicken Farm (same as above)
