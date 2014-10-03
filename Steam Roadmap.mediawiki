@@ -215,14 +215,19 @@ Even one such video would be more helpful than endless discussions.
 *No "moving that menu a bit too left", no "making this list a bit bigger", no "change cameraspeed":
 Delete all your configs and custom configurations because that is how new players will experience it.
 
+'''STATUS:''' 
+*Nobody is playing with default interface. 
+*GUI is constantly being worked on and not final.
+
 ===Hotkeys===
 *Hotkey selection should be clearer. Epic menu may not be the best framework for this, as it uses a simple list, while most RTS games either use a grid or a tree. 
 *"Construction Hotkeys" in should probably just be removed (Integral Menu/Command Panel deals with this in a gridded fashion, its alternatives also have their own way of doing production hotkeys). 
 *"Selection Hotkeys" could probably benefit from some thought given to the various groups this may be useful for. Rise of Nations is a good example of type-based selection hotkeys done very well, though that game only applies them to buildings.
 
 '''STATUS:''' 
-*Nobody is playing with default interface. 
-*GUI is constantly being worked on and not final.
+*Integral Menu/Command Panel has production hotkeys laid out in a gridded fashion.
+*Hotkey assignment menu uses internal names for Command Hotkeys, should be more human-readable.
+*Hotkey assignment menu uses clear names for Selection Hotkeys, though maybe more group options should be added.
 
 ==Tutorials, Missions, Manuals ==
 *The tutorials must be 100% clear and work. Needs selection of first few missions that newbies play.
