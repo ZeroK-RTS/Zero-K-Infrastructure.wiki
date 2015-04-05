@@ -15,6 +15,7 @@ Campaign definition
 * Planets
 * Journal entries
 * Background image
+* Icon (for hypothetical multi-campaign selector)
 * Text blurb
 
 Campaign progress data store
@@ -27,6 +28,7 @@ Each journal entry should be assembled at read time from several different bits 
 
 Journal entry
 * Name
+* Image (optional)
 * All associated text fragments
 * Code to select which fragments to use
 
