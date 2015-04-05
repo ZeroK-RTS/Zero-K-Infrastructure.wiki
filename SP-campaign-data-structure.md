@@ -1,4 +1,5 @@
 Planet definition
+* Name
 * X/Y position on galaxy map
 * Mission ID
 * Planet image
@@ -7,9 +8,10 @@ Planet definition
 * Unlock rewards
 * Associated journal entries
 * Other variables
-** Hide if not unlocked?
+ * bool: Hide if not unlocked
 
 Campaign definition
+* Name
 * Planets
 * Journal entries
 * Background image
@@ -21,4 +23,12 @@ Campaign progress data store
 * Comm modules unlocked
 * Other miscellaneous variables
 
-Each journal entry should be assembled from several different bits of text, selected based on variables set during campaign progress
+Each journal entry should be assembled at read time from several different bits of text, selected based on variables set during campaign progress
+
+Journal entry
+* Name
+* All associated text fragments
+* Code to select which fragments to use
+
+Journal text fragment
+* Text
