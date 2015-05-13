@@ -52,3 +52,5 @@ The "0 Spectators" thing is intended to let people in a custom battle notice if 
 Lack of ban. The host may want to ban a player from their room if they are being disruptive. This could easily be added as an option next to kick.
 
 Lock/Unlock. The host may want to start the game without people coming in and messing it up. A Lock/Unlock option could be added in place of "0 Spectators".
+
+The team window may need a scrollbar to support a very large number of players.
