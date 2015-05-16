@@ -5,6 +5,20 @@ The main goal of the skirmish tab is to get new players into a normal ZK game wi
 
 The main goal of the custom battle tab is to let people setup and play games with their friends. A secondary goal is to support the hosting of unusual games such as FFA. The custom battle tab is not meant to replace the current Teams, Chicken or 1v1 rooms. That is the task of the matchmaker.
 
+# Latest Design
+This is the latest design
+![](http://i.imgur.com/4JAlLNU.png)
+
+The team display area is unbounded unless there are enough teams and players for a scrollbar to be required. This makes the UI uncluttered in most cases.
+
+The box below the team display box is a chat area. This chat will be duplicated in a channel within the chat tab. The chat area will not be in the single player skirmish version of this screen.
+
+The Start and Balance buttons are only available to the host. The Balance button will take all players and distribute them between the currently occupied teams (if there were 3 teams occupied by players then the balance is done on those 3 teams). The distribution uses team elo but custom battles should not affect elo.
+
+Start areas has two options: Fixed and Shuffle. Chickens has all the appropriate options (None, Easy, Medium, Hard, Very Hard, Suicidal) and if set other than None the game will contain a chicken bot on the appropriate unoccupied team.
+
+# Old Design
+
 ## Layout
 The screen contains three main windows: The team window, the map window and the chicken window.
 
