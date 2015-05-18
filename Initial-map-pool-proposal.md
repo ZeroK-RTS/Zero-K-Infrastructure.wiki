@@ -7,18 +7,19 @@ Overall, the pool should be a good representative cross-section of the styles of
 #Initial pool proposal:
 
 ##1v1:
-* Trojan Hills (Solid map for most factories)  
-* Ravaged (Solid for all factories; somewhat atypical design)  
-* Onyx Cauldron (Another solid for all factories map; Also the prettiest map)  
-* Titan Duel (Good semi-flat map to practice vehicles and importance of corners vs centre)   
-* Red Comet (It's pretty iconic)  
-* Comet Catcher Redux (Also iconic, though less so than Red Comet)  
-* Wanderlust (Solid map for bots, though does work with most factories; possibly too defensive)  
-* Intersection   
-* Desert Needle Small  
-* Eye of Horus (Nice middle ground between the comets)  
-* Tartarus (Excellent design, but the lava in the middle will need to change to look more cooled to avoid confusion)  
-* (_maybe_) Altair Crossing (Good demonstration of the power of reclaim; might be too esoteric in playstyle)  
+* Barren - small metal light map.  
+* Ravaged - solid for all factories, somewhat atypical design.  
+* Onyx Cauldron - Another solid for all factories map, Also the prettiest map
+_OR_ Obsidian when its issues with map get fixed (feature one or another)
+* Titan Duel - good semi-flat map to practice vehicles and importance of corners vs centre
+_OR_ Red Comet/Red Craters - not sure which one is better but I would say that Titan Duel kinda wins in this situation.   
+* Comet Catcher Redux - iconic very macro heavy map
+_OR_ Hide and Seek - dependent which one will get remade. 
+* Intersection - very solid medium sized map with defensive base.
+* Eye of Horus - nice middle ground between the comets.
+* Tartarus - Excellent design, but the lava in the middle will need to change to look more cooled or gain lava features to avoid confusion.
+* Icy Shell - small melee map with heavy inaccessible by vechs center mex, both vechs and bots work here.
+* Avalanche - interesting map design, needs its trees to be remade.
 
 ##2v2 - 4v4:  
 * Red Comet  
