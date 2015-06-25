@@ -119,7 +119,7 @@ using tags.
 * Suggestion: Prefix title with "STEAM" - eg "STEAM: Tutorial crashes"
 
 
-### STATUS: big mess.
+### STATUS: getting there.
 
 May 2015: 
 * The new bugtrackers at https://github.com/ZeroK-RTS/ has become same mess as old bugtracker at google.
@@ -130,6 +130,10 @@ May 2015:
 * Bugtracker is not used all that much, more common threads in forum.
 * Problems are accepted as "everyone knows about it" and not added to bugtracker
 
+June 2015:
+* Ticket count is decreasing, issues resolved daily and investigated
+* googlecode bugtracker almost unused but still exists (wiki reimplementation required for deletion of project)
+* Ticket discussion (in PR and Issues) overcome dev use of forums
 
 ## Helping one player does not fix the bug
 Any problem needs to be reported:
