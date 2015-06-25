@@ -133,7 +133,7 @@ May 2015:
 June 2015:
 * Ticket count is decreasing, issues resolved daily and investigated
 * googlecode bugtracker almost unused but still exists (wiki reimplementation required for deletion of project)
-* Ticket discussion (in PR and Issues) overcome dev use of forums
+* Ticket discussion (in PR and Issues) largely overcame dev use of forums
 
 ## Helping one player does not fix the bug
 Any problem needs to be reported:
