@@ -1,0 +1,3 @@
+Zero-K Lobby for .NET 4.0 (ZKL-XP). has its own copies of projects on which ZKL depends (PlasmaShared, PlasmaDownloader, LobbyClient, Benchmarker). Any changes to these dependencies need to be ported by hand to update ZKL-XP (likewise for modifications to the lobby client project itself).
+
+To test/build the project, load ZeroKLobby_NET4.0 as its own solution or into an existing solution. **Do not modify the rest of the solution!** Once committed, the server can build and make new versions available, or they can be manually uploaded to FTP (ftp://zero-k.info/www/lobby).
