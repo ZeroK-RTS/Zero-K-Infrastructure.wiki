@@ -28,6 +28,10 @@ Springie died, had to be restarted. http://zero-k.info/Forum/Thread/20736
 
 A faulty change was pushed to live that spammed constant errors into the log causing the db to grow uncontrollably and take up all available HDD space.
 
+### 2016-02-15 (20 minutes)
+
+Springie crashed with an OutOfMemory exception.
+
 ### 2016-03-05 (about 5 hours)
 
 The whole machine went down and wasn't responding to RDP. Eventually it came back up again by itself.
