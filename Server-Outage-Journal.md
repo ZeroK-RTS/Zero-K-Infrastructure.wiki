@@ -1,6 +1,6 @@
-<sub>Roughly once per month I have to restart ZKLS or Springie because it stops working for one reason or another. To get a better picture of how stable the server is and what usually causes outages, I've created this journal.</sub>
+<sub>Every now and then I have to restart ZKLS or Springie because it stops working for one reason or another. To get a better picture of how stable the server is and what usually causes outages, I've created this journal.</sub>
 
-<sub>Please add a line here for every unplanned server outage we have with the date (UTC), duration and a short description with known or tentative causes.</sub>
+<sub>Please add a line here for every unplanned server outage we have with the date, duration and a short description with known or tentative causes.</sub>
 
 <sub>-- ikinz</sub>
 
@@ -24,10 +24,14 @@ ZKLS went down, worked after site restart. http://zero-k.info/Forum/Thread/20689
 
 Springie died, had to be restarted. http://zero-k.info/Forum/Thread/20736
 
+### 2015-12-26 (intermittent failures throughout the day)
+
+A faulty change was pushed to live that spammed constant errors into the log causing the db to grow uncontrollably and take up all available HDD space.
+
 ### 2016-03-05 (about 5 hours)
 
 The whole machine went down and wasn't responding to RDP. Eventually it came back up again by itself.
 
 ### 2016-03-13 (about 1.5 hours)
 
-ZKLS stopped giving out the initial info on login, instead it would slowly send 3-5 User {} messages and then close the connection. Restarting site fixed it.
+ZKLS stopped giving out the initial info on login, instead it would slowly send 3-5 User {} messages and then close the connection. Restarting site fixed it. http://zero-k.info/Forum/Thread/22166
