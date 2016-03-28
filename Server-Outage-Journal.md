@@ -39,3 +39,7 @@ The whole machine went down and wasn't responding to RDP. Eventually it came bac
 ### 2016-03-13 (about 1.5 hours)
 
 ZKLS stopped giving out the initial info on login, instead it would slowly send 3-5 User {} messages and then close the connection. Restarting site fixed it. http://zero-k.info/Forum/Thread/22166
+
+### 2016-03-28 (20 minutes)
+
+Windows update. http://zero-k.info/Forum/Thread/22218
