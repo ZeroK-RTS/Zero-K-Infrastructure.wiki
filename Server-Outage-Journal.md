@@ -43,3 +43,7 @@ ZKLS stopped giving out the initial info on login, instead it would slowly send 
 ### 2016-03-28 (20 minutes)
 
 Windows update. http://zero-k.info/Forum/Thread/22218
+
+### 2016-05-07 (2 hours, then another 10 minutes)
+
+http://zero-k.info/Forum/Thread/22412
