@@ -47,3 +47,5 @@ Windows update. http://zero-k.info/Forum/Thread/22218
 ### 2016-05-07 (2 hours, then another 10 minutes)
 
 http://zero-k.info/Forum/Thread/22412
+
+### 2016-09-14 (2 hours)
