@@ -13,6 +13,7 @@ Overall, the pool should be a good representative cross-section of the styles of
 * Titan Duel - good semi-flat map to practice vehicles and importance of corners vs centre 
 * Comet Catcher Redux - iconic very macro heavy map
 * Living Lands - Fills the small map void.
+
 ##1v1 if we have more than 6 maps for it in rotation. then add:
 * Lonely Oasis - Fairly solid map, but deceptively only really for bots.
 * Fairyland - The design encourages scouting and considering multiple paths, but tends to bog down in the center.
