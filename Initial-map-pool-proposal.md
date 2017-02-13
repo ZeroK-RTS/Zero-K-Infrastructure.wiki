@@ -7,34 +7,37 @@ Overall, the pool should be a good representative cross-section of the styles of
 #Initial pool proposal:
 
 ##1v1:
-* Barren - small metal light map.  
-* Ravaged - solid for all factories, somewhat atypical design.  
-* Onyx Cauldron - Another solid for all factories map, Also the prettiest map
-_OR_ Obsidian when its issues with map get fixed (feature one or another)
-* Titan Duel - good semi-flat map to practice vehicles and importance of corners vs centre
-_OR_ Red Comet/Red Craters - not sure which one is better but I would say that Titan Duel kinda wins in this situation.   
+* Ravaged - solid for all factories, somewhat atypical design.
+* Adansonia - Slightly skewed towards bots, but still options exist for almost all factories.
+* Trojan Hills - Provides a healthy range of strategic options, unit paths, and even useful start locations
+* Titan Duel - good semi-flat map to practice vehicles and importance of corners vs centre 
 * Comet Catcher Redux - iconic very macro heavy map
-_OR_ Hide and Seek - dependent which one will get remade. 
-* Intersection - very solid medium sized map with defensive base.
-* Eye of Horus - nice middle ground between the comets.
-* Tartarus - Excellent design, but the lava in the middle will need to change to look more cooled or gain lava features to avoid confusion.
-* Icy Shell - small melee map with heavy inaccessible by vechs center mex, both vechs and bots work here.
-* Avalanche - interesting map design, needs its trees to be remade.
+* Living Lands - Fills the small map void.
+##1v1 if we have more than 6 maps for it in rotation. then add:
+* Lonely Oasis - Fairly solid map, but deceptively only really for bots.
+* Fairyland - The design encourages scouting and considering multiple paths, but tends to bog down in the center.
+* Isle of Grief - Provides a lot of variety in games, but only if Gunship cheese gets deflected or isn't used.
+* Red Comet/Red Craters - I think Titan Duel fits the medium-sized flat map role better, but only by a small margin.
+* Eye of Horus - The largest flat map that still works for bots, so pretty healthy for strategic variety, but rather awkward to play on when learning it.
+* Iceland - It's quite large, though it seems viable for all ground factories, but may be a bit difficult for some computers to play at a solid framerate
 
 ##2v2 - 4v4:  
 * Red Comet  
 * Comet Catcher Redux  
-* Eye of Horus  
+* Eye of Horus
 * Desert Needle Small 
-* Titan Duel (End 1v1 repeats here)  
 * Bandit Plains  
-* Valles Marineris  
 * Tabula  
-* LLTAComplex - maybe? it is a nice looking medium map with DSD-like design
+##2v2 - 4v4 if we have more than 6 maps for it in rotation. then add:
+* Titan Duel 
+* Valles Marineris  
+ 
 
 ##5v5+ (if automatched):
 
 ##FFA (if automatched):
+* La Isla Bonita
+* Ternion
 
 ##Chickens (if automatched):
 * Chicken Nuggets (it's built for the gametype)
