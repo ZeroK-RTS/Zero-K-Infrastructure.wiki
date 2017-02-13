@@ -29,6 +29,7 @@ Overall, the pool should be a good representative cross-section of the styles of
 * Desert Needle Small 
 * Bandit Plains  
 * Tabula  
+
 ##2v2 - 4v4 if we have more than 6 maps for it in rotation. then add:
 * Titan Duel 
 * Valles Marineris  
