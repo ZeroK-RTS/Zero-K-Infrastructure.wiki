@@ -7,16 +7,16 @@ Overall, the pool should be a good representative cross-section of the styles of
 #Initial pool proposal:
 
 ##1v1:
-* Ravaged - solid for all factories, somewhat atypical design.
 * Adansonia - Slightly skewed towards bots, but still options exist for almost all factories.
 * Trojan Hills - Provides a healthy range of strategic options, unit paths, and even useful start locations
 * Titan Duel - good semi-flat map to practice vehicles and importance of corners vs centre 
 * Comet Catcher Redux - iconic very macro heavy map
 * Living Lands - Fills the small map void.
+* Fairyland - The design encourages scouting and considering multiple paths, but tends to bog down in the center.
 
 ##1v1 if we have more than 6 maps for it in rotation. then add:
+* Ravaged - solid for all factories, somewhat atypical design, but perhaps being a StarCraft clone would be a touch cheap.
 * Lonely Oasis - Fairly solid map, but deceptively only really for bots.
-* Fairyland - The design encourages scouting and considering multiple paths, but tends to bog down in the center.
 * Isle of Grief - Provides a lot of variety in games, but only if Gunship cheese gets deflected or isn't used.
 * Red Comet/Red Craters - I think Titan Duel fits the medium-sized flat map role better, but only by a small margin.
 * Eye of Horus - The largest flat map that still works for bots, so pretty healthy for strategic variety, but rather awkward to play on when learning it.
