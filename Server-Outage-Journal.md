@@ -1,3 +1,5 @@
+## See [our public pingdom page](http://stats.pingdom.com/ziv989e8cw4k/2668501/history) courtesy of Chesti
+
 <sub>Every now and then I have to restart ZKLS or Springie because it stops working for one reason or another. To get a better picture of how stable the server is and what usually causes outages, I've created this journal.</sub>
 
 <sub>Please add a line here for every unplanned server outage we have with the date, duration and a short description with known or tentative causes.</sub>
